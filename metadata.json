@@ -1,0 +1,6 @@
+{
+  "name": "Nocturne Launcher",
+  "description": "Pure black AMOLED Android home screen launcher built in Kotlin and Jetpack Compose with an interactive preview and downloadable Android Studio project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
